@@ -6,6 +6,8 @@
 
 🎓 I'm a **BTech student** learning by building in public.
 
+📄 **[My Resume](Abhishek_Pradhan_Resume.pdf)**
+
 🚀 For the next **60 days**, I'm publishing **one useful, beginner-friendly repository every day** — small projects, clear explanations and code you can actually run.
 
 Whether you are taking your first steps in programming or simply enjoy watching a project grow day by day, you are very welcome here! 🌱
