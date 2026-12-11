@@ -44,7 +44,7 @@ Whether you are taking your first steps in programming or simply enjoy watching 
 
 ## 📈 60-day progress
 
-**Day 00 of 60** ✅ — the demo is complete, and the challenge is under way!
+**Day 1 of 60** ✅ — [Day 01 — Python Basics: Personal Intro Card Generator](https://github.com/Abhi7849/day-01-python-basics) is complete, and the challenge is under way!
 
 🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜
 
