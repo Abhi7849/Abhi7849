@@ -44,9 +44,9 @@ Whether you are taking your first steps in programming or simply enjoy watching 
 
 ## 📈 60-day progress
 
-**Day 1 of 60** ✅ — [Day 01 — Python Basics: Personal Intro Card Generator](https://github.com/Abhi7849/day-01-python-basics) is complete, and the challenge is under way!
+**Day 2 of 60** ✅ — [Day 02 — Data Types & Operators: Type & Operator Explorer](https://github.com/Abhi7849/day-02-data-types-and-operators) is complete. Previous: [Day 01 — Python Basics](https://github.com/Abhi7849/day-01-python-basics).
 
-🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜
+🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜
 
 Follow along each day to see a new repository appear, and feel free to try the exercises, suggest ideas or build your own version.
 
@@ -61,4 +61,4 @@ Follow along each day to see a new repository appear, and feel free to try the e
 
 > ✨ *"Small progress every day adds up to big results."*
 
-Thanks for visiting — see you on Day 01! 🚀
+Thanks for visiting — see you on Day 03! 🚀
