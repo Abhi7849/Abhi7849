@@ -44,9 +44,9 @@ Whether you are taking your first steps in programming or simply enjoy watching 
 
 ## 📈 60-day progress
 
-**Day 4 of 60** ✅ — [Day 04 — Conditionals: Grade Checker](https://github.com/Abhi7849/day-04-conditionals) is complete. Previous: [Day 03 — Strings: Text Toolkit](https://github.com/Abhi7849/day-03-strings), [Day 02 — Data Types & Operators](https://github.com/Abhi7849/day-02-data-types-and-operators), [Day 01 — Python Basics](https://github.com/Abhi7849/day-01-python-basics).
+**Day 5 of 60** ✅ — [Day 05 — Loops in C](https://github.com/Abhi7849/day-05-loops) is complete. Previous: [Day 04 — Conditionals: Grade Checker](https://github.com/Abhi7849/day-04-conditionals), [Day 03 — Strings: Text Toolkit](https://github.com/Abhi7849/day-03-strings), [Day 02 — Data Types & Operators](https://github.com/Abhi7849/day-02-data-types-and-operators), [Day 01 — Python Basics](https://github.com/Abhi7849/day-01-python-basics).
 
-🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜
+🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜
 
 Follow along each day to see a new repository appear, and feel free to try the exercises, suggest ideas or build your own version.
 
@@ -61,4 +61,4 @@ Follow along each day to see a new repository appear, and feel free to try the e
 
 > ✨ *"Small progress every day adds up to big results."*
 
-Thanks for visiting — see you on Day 05! 🚀
+Thanks for visiting — see you on Day 06! 🚀
