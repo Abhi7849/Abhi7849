@@ -4,7 +4,7 @@
 ![60-day challenge](https://img.shields.io/badge/60--Day%20Challenge-In%20Progress-orange)
 ![Beginner friendly](https://img.shields.io/badge/Beginner-Friendly-brightgreen)
 
-🎓 I'm a **BTech student** learning by building in public.
+🎓 I'm a **B.Tech student** learning by building in public.
 
 📄 **[My Resume](Abhishek_Pradhan_Resume.pdf)**
 
@@ -61,4 +61,4 @@ Follow along each day to see a new repository appear, and feel free to try the e
 
 > ✨ *"Small progress every day adds up to big results."*
 
-Thanks for visiting — see you on Day 06! 🚀
+Thanks for visiting! 🚀
